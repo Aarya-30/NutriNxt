@@ -4,3 +4,4 @@ src/main/resources/*firebase-adminsdk*.json
 *.class
 .idea/
 *.iml
+tempcoderunnerFile.*
