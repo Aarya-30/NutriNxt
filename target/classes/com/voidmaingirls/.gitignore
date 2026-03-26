@@ -1,0 +1,6 @@
+target/
+src/main/resources/*firebase-adminsdk*.json
+*firebase-adminsdk*.json
+*.class
+.idea/
+*.iml
